@@ -1,4 +1,4 @@
-## **TDD가 정확히 뭘까?**
+# **TDD가 정확히 뭘까?**
 
 > **TDD란 Test Driven Development의 약자로 ‘테스트 주도 개발’ 이라고 한다.**
 > 
